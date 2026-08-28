@@ -1,3 +1,10 @@
-.idea/
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.idea/
+dist/
+build/
+*.egg-info/
+.DS_Store
